@@ -30,3 +30,6 @@ coverage/
 test/configuration*.json
 !test/configuration.example.json
 snippets_test/
+# Written by the batch and appearance snippets
+/barcodes.zip
+test_data/QrCustom.jpeg
