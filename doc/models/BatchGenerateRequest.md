@@ -11,6 +11,6 @@ Batch barcode generation request.
 
 Name | Type | Description | Notes
 ---- | ---- | ----------- | -----
-**archiveFormat** | [**BatchArchiveFormat**](BatchArchiveFormat.md) | Format of the returned archive. Default value: Zip. | [optional] [default to BatchArchiveFormat.zip]
+**archiveFormat** | [**BatchArchiveFormat**](BatchArchiveFormat.md) | Format of the returned archive. Default value: Zip. | [optional] 
 **items** | [**List&lt;BatchGenerateItem&gt;**](BatchGenerateItem.md) | Barcodes to generate. A batch must contain between one and three items. | [default to const []]
 

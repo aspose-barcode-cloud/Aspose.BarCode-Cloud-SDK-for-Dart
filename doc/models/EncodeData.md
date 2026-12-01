@@ -11,6 +11,6 @@ Data to encode in a barcode.
 
 Name | Type | Description | Notes
 ---- | ---- | ----------- | -----
-**dataType** | [**EncodeDataType**](EncodeDataType.md) | Type of data to encode. Default value: StringData. | [optional] [default to EncodeDataType.stringData]
+**dataType** | [**EncodeDataType**](EncodeDataType.md) | Type of data to encode. Default value: StringData. | [optional] 
 **data** | **String** | String that represents the data to encode. | 
 
