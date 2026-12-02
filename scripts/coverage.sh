@@ -38,6 +38,4 @@ dart pub global run coverage:format_coverage \
   --report-on=lib
 
 echo "==> Checking line coverage"
-# `python`, or `python3` where only that exists (e.g. a stock Ubuntu 26.04).
-python="$(command -v python || command -v python3)"
-"${python}" scripts/coverage.py lcov coverage/lcov.info --threshold "${THRESHOLD}"
+python scripts/coverage.py lcov coverage/lcov.info --threshold "${THRESHOLD}"
