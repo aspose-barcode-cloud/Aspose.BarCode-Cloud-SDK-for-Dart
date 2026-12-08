@@ -8,7 +8,7 @@ import 'package:aspose_barcode_cloud/aspose_barcode_cloud.dart';
 Archive format for batch barcode generation.
 ## Allowable values
 
-* **BatchArchiveFormat.zip**
-* BatchArchiveFormat.tar
-* BatchArchiveFormat.tarGzip
+* **BatchArchiveFormat.Zip**
+* BatchArchiveFormat.Tar
+* BatchArchiveFormat.TarGzip
 

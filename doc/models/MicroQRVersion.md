@@ -8,9 +8,9 @@ import 'package:aspose_barcode_cloud/aspose_barcode_cloud.dart';
 MicroQR barcode version. Mirrors https://reference.aspose.com/barcode/net/aspose.barcode.generation/microqrversion/
 ## Allowable values
 
-* **MicroQRVersion.auto**
-* MicroQRVersion.m1
-* MicroQRVersion.m2
-* MicroQRVersion.m3
-* MicroQRVersion.m4
+* **MicroQRVersion.Auto**
+* MicroQRVersion.M1
+* MicroQRVersion.M2
+* MicroQRVersion.M3
+* MicroQRVersion.M4
 
