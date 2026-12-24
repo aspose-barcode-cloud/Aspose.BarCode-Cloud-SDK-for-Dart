@@ -4,7 +4,7 @@
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/aspose-barcode-cloud/test-coverage/main/dart/coverage-badge.json)](https://github.com/aspose-barcode-cloud/test-coverage)
 
 - API version: 4.0
-- SDK version: 4.26.11
+- SDK version: 4.26.12
 
 ## SDK and API Version Compatibility:
 
@@ -53,7 +53,7 @@ Add this dependency to your *pubspec.yaml*:
 
 ```yaml
 dependencies:
-  aspose_barcode_cloud: 4.26.11
+  aspose_barcode_cloud: 4.26.12
 ```
 
 ## Sample usage
