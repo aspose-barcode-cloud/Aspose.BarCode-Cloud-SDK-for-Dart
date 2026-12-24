@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 4.26.12
+
+* December 2026 Release
+
 ## 4.26.11
 
 * November 2026 Release
